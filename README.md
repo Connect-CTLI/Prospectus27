@@ -9,11 +9,11 @@ The interactive web version of the Cape Teaching and Leadership Institute (CTLI)
 | File | What it is |
 |---|---|
 | `index.html` | The full web page. Data, logo and photo are built in, so it needs no server or database. |
-| `CTLI-Prospectus-2027.pdf` | The PDF prospectus for the download button. Add it when the 2027 PDF is ready. Keep this exact name. |
+| `CTLI-Prospectus-2027.pdf` | The PDF prospectus for the download button. Keep this exact name. |
 
 ## Status
 
-The page is set up for 2027 and shows a "programme is being finalised" message until the 2027 opportunities are added from the CTLI PLO Register 2027.
+The page holds the 2027 draft programme (30 opportunities, 42 scheduled dates) from the Global Calendar Draft 2027. Registration links are placeholders until the real links are available.
 
 The 2026 prospectus stays in its own repository (`CTLI-Prospectus`) and is not affected by anything here.
 
