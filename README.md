@@ -1,8 +1,8 @@
 # CTLI Prospectus 2027
 
-The interactive web version of the Cape Teaching and Leadership Institute (CTLI) Prospectus 2027: professional learning opportunities for teachers, school leaders and support staff across the Western Cape.
+The interactive web version of the Cape Teaching and Leadership Institute (CTLI) Prospectus 2027: professional learning opportunities for teachers and school leaders across the Western Cape.
 
-**Live page (once published):** https://connect-ctli.github.io/CTLI-Prospectus-2027/
+**Live page:** https://connect-ctli.github.io/Prospectus27/
 
 ## What is in this repository
 
